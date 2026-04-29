@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the admission process?",
+    "answer": "Fill the online form at college website, submit documents, appear for entrance test."
+  },
+  {
+    "question": "What are the fees?",
+    "answer": "B.Tech fees are ₹85,000/year. MBA fees are ₹1,20,000/year."
+  },
+  {
+    "question": "Is hostel available?",
+    "answer": "Yes, separate hostels for boys and girls. Fee is ₹40,000/year including food."
+  },
+  {
+    "question": "What courses are offered?",
+    "answer": "B.Tech (CS, ME, EE, Civil), MBA, MCA, BBA, B.Sc."
+  },
+  {
+    "question": "When is the last date to apply?",
+    "answer": "Application closes on July 15th every year."
+  },
+  {
+    "question": "What is the placement record?",
+    "answer": "95% placement rate. Average package ₹6.5 LPA. Top recruiters: TCS, Infosys, Wipro, Amazon."
+  },
+  {
+    "question": "Are scholarships available?",
+    "answer": "Yes, merit-based and need-based scholarships up to 100% fee waiver."
+  },
+  {
+    "question": "What is the college timing?",
+    "answer": "College runs from 9 AM to 5 PM, Monday to Saturday."
+  },
+  {
+    "question": "How to contact the admission office?",
+    "answer": "Call: 0123-456789, Email: admissions@college.edu"
+  }
+]
